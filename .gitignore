@@ -6,3 +6,29 @@ __pycache__/
 data/raw/
 data/processed/
 models/trained/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# Uploaded datasets
+data/uploads/
+data/uploads/*
+*.xlsx
+*.xls
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
